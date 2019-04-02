@@ -11,6 +11,7 @@ For creating and maintaining the lernOS content a lot of software is used. We tr
 * [Microsoft OneNote](https://en.wikipedia.org/wiki/Microsoft_OneNote) - digital notebook used for the circle template and the [memex](https://en.wikipedia.org/wiki/Memex) (in the future)
 * [MiKTeX](https://miktex.org) - LaTeX distribution for Windows used by pandoc to create pdf format.
 * [Pandoc](https://pandoc.org) - converter for converting the markdown source to other formats (e.g. docx, pdf, epub, html).
+* [Typora](https://typora.io/) - [markdown](https://en.wikipedia.org/wiki/Markdown) editor for writing the single source content.
 
 # Community Contributions
 One basic idea of lernOS is that it is not a one size fits all approach. Users (individuals and organizations) should adapt it to their needs. If users publish their adoptions they can list and link it here in this section. Just add another bullet point, a title, a short description and a link if available.
