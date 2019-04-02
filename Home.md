@@ -20,7 +20,7 @@ One basic idea of lernOS is that it is not a one size fits all approach. Users (
 * [Sketchnote Out Loud](https://twitter.com/karlcdamke/status/1041617789285556224?s=21) - a lernOS style by [@karlcdamke](https://twitter.com/karlcdamke) to learn sketchnoting in a lernOS Circle.
 * ... add your contribution here ...
 
-# lernOS Toolkit
+# lernOS Toolset
 * **Web Conferencing** like [Skype for Business](https://en.wikipedia.org/wiki/Skype_for_Business), [Skype](https://en.wikipedia.org/wiki/Skype), [Zoom](https://en.wikipedia.org/wiki/Zoom_Video_Communications), [GoToMeeting](https://en.wikipedia.org/wiki/GoToMeeting), [Circuit](https://circuit.com)
 * **Instant Messengers** like [Threema](https://en.wikipedia.org/wiki/Threema), [MS Teams](https://en.wikipedia.org/wiki/Microsoft_Teams), [Slack](https://en.wikipedia.org/wiki/Slack_(software)), [WhatsApp](https://en.wikipedia.org/wiki/WhatsApp), [WeChat](https://en.wikipedia.org/wiki/WeChat), [Telegram](https://en.wikipedia.org/wiki/Telegram_(service)), [Signal](https://en.wikipedia.org/wiki/Signal_(software)), [RocketChat](https://rocket.chat)
 * **Enterprise Social Networks** like [Jive](https://en.wikipedia.org/wiki/Jive_Software), [Yammer](https://en.wikipedia.org/wiki/Yammer), [Connections](https://en.wikipedia.org/wiki/IBM_Connections), [Lithium](https://en.wikipedia.org/wiki/Lithium_Technologies), [Workplace by Facebook](https://en.wikipedia.org/wiki/Workplace_by_Facebook)
