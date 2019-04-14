@@ -1,5 +1,8 @@
 Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS. Netiquette: be excellent to each other.
 
+# Tutorials
+* How to use MS Teams and OneNote in Circles
+
 # Used Software
 For creating and maintaining the lernOS content a lot of software is used. We try to use open source software if possible.
 
