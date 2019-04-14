@@ -4,3 +4,6 @@ In addition to the physical meetings of circles the circle members often need po
 1. Install the MS Teams desktop app and/or the mobile app for your devices.
 1. Decide in the circle if you want to go with only the general channel for chat or add other channels (e.g. one per circle member).
 1. Add the [lernOS OneNote Circle Template](https://github.com/simondueckert/lernos/tree/master/lernOS%20Circle%20Template) (extension: .onepkg) to MS teams and add it as tab in the general channel.
+
+# Weblinks
+* [Create MS Teams based on JSON templates](https://www.sharepointnutsandbolts.com/2019/03/create-microsoft-teams-from-template.html)
