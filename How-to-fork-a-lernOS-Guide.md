@@ -25,3 +25,10 @@ After the installation of Typora you can edit the guide. Change the katas or any
 The make.bat file in the repository has to be executed to create the target formats of the guide. To make this bat-file work you need to install pandoc, ImageMagick, MiKTeX, Ghostscribt, and Calibre. All software packages must be executable from the Windows command line (Win + cmd). The TeX template used for the lernOS Guides is the [one created by Wandmalfarbe](https://github.com/Wandmalfarbe/pandoc-latex-template).
 
 Install all software packages. Double click on make.bat. If there are any error messages solve all problems. If the script runs successfully there should be the following guide versions in the same directory like the md docx, pdf, html, epub, and mobi.
+
+# Step 4
+The metadata for the guide like title, author, date of publication etc. are configured in metadata/metadata.yaml.
+
+Change titlepage-color to “009999”. Put your logo version in the images folder and change logo to the correct filename.
+
+Run make.bat again and your guide should be available as wanted.
