@@ -9,8 +9,14 @@ Creating your own version of a lernOS Guide is easy. This tutorial describes the
 # What You’ll Need
 * Github account
 * Software: Github Desktop
+* A Markdown Editor e.g. Typora
 
 # Step 1
 Log in to github and navigate to https://github.com/cogneon/lernos-for-you. Click on Fork in the upper right to create your own copy of the lernos repository.
 
 Open github desktop, log in, an sync your lernos-for-you repository to you local computer.
+
+# Step 2
+The .md file in the repository is the source file for the guide. You can edit it with any text editor. For a comfortable editing process a WYSIWYG markdown editor like Typora is suggested.
+
+After the installation of Typora you can edit the guide. Change the katas or any other content as you like.
