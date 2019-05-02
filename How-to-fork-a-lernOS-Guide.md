@@ -32,3 +32,6 @@ The metadata for the guide like title, author, date of publication etc. are conf
 Change titlepage-color to “009999”. Put your logo version in the images folder and change logo to the correct filename.
 
 Run make.bat again and your guide should be available as wanted.
+
+# Step 5
+Use github desktop to push your changes to the online repository. Your new guide is now publically available.
