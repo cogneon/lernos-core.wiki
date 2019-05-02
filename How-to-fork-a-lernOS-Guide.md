@@ -19,4 +19,7 @@ Open github desktop, log in, an sync your lernos-for-you repository to you local
 # Step 2
 The .md file in the repository is the source file for the guide. You can edit it with any text editor. For a comfortable editing process a WYSIWYG markdown editor like Typora is suggested.
 
-After the installation of Typora you can edit the guide. Change the katas or any other content as you like.
+After the installation of Typora you can edit the guide. Change the katas or any other content as you like and save it.
+
+# Step 3
+The make.bat file in the repository has to be executed to create the target formats of the guide. To make this bat-file work you need to install pandoc, ImageMagick, and MiKTeX. All software packages must be executable from the Windows command line (Win + cmd). The TeX template used for the lernOS Guides is the [one created by Wandmalfarbe](https://github.com/Wandmalfarbe/pandoc-latex-template).
