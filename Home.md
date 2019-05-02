@@ -2,6 +2,7 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 
 # Tutorials
 * [How to use MS Teams and OneNote in Circles](https://github.com/simondueckert/lernos-core/wiki/How-to-use-MS-Teams-and-OneNote-in-Circles)
+* [How to fork a lernOS Guide](https://github.com/cogneon/lernos-core/wiki/How-to-fork-a-lernOS-Guide)
 
 # Used Software
 For creating and maintaining the lernOS content a lot of software is used. We try to use open source software if possible.
