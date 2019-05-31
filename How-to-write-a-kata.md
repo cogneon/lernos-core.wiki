@@ -2,7 +2,7 @@ Katas are the exercises in lernOS. A collection of katas build a learning path t
 
 This short description should help practitioners to create new lernOS Katas, Learning Paths, and Guides. The ideas for structuring katas is derived from the Sushi Cards in Coder Dojos, the wikiHow tutorial collection and the format of the Liberating Structures.
 
-# Documentation of a kata
+# Kata Documentation
 The following elements can be used to document a kata in a structured way. The section "Instruction" can be used to create sushi cards for the kata.
 
 1. **Title:** the name of the kata. Should be short, precise, and "sticky" (e.g. "Future Backwards").
