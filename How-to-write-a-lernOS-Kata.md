@@ -9,3 +9,5 @@ The following elements can be used to document a kata in a structured way. The s
 2. **Description:** a short description of the kata in one sentence.
 3. **Duration:** the time necessary to run the kata (default: in minutes). 
 4. **Instruction:** a numbered list of activities that need to be done in order to run the kata. If necessary the instruction can contain links and/or images (see also [Making Sushi Cards](http://kata.coderdojo.com/wiki/Making_Sushi_Cards)).
+5. **Category:** tbd.
+6. **Difficulty level:** Beginner, Intermediate, Advanced
