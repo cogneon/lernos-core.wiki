@@ -15,5 +15,11 @@ Der lernOS für Dich Leitfaden beschreibt den lernOS Ansatz auf individueller Eb
 
 Der Akteur bei lernOS für Dich ist der einzelne Lernende.
 
+Der Lernende verwendet 3-monatige Sprints (auch lernOS Sprint, Learning Sprint), um sich selber Lernziele zu stecken und diese zu erreichen.
+
+Für die Formulierung der Lernziele verwendet der Lernende das Format Objectives & Key Results (OKR).
+
+Der Lernende kann die Lernziele alleine, im Lerndandem (2 Personen) oder im Circle (4-5 Personen) verfolgen.
+
 # lernOS Toolbox
 Die lernOS Toolbox stellt Leitfäden zu Tools und Methoden bereit, die Individuen, Teams oder Organisationen im Rahmen ihres lernOS Ansatzes verwenden können.
