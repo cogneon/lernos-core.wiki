@@ -1,5 +1,7 @@
 Die **lernOS Spezifikation** definiert den Kern von lernOS (lernOS Core). Die Spezifikation entsteht hier im Wiki, später wird sie in ein Repository unter Versionsverwaltung überführt.
 
+Hinweis: die Spezifikation muss noch gegendert werden.
+
 # lernOS für Organisationen
 Der lernOS für Organisationen beschreibt den lernOS Ansatz auf organisationaler Ebene, z.B. für Unternehmen, Behörden, Schulen, Hochschulen oder Vereine.
 
@@ -17,9 +19,11 @@ Der Akteur bei lernOS für Dich ist der einzelne Lernende.
 
 Der Lernende verwendet 3-monatige Sprints (auch lernOS Sprint, Learning Sprint), um sich selber Lernziele zu stecken und diese zu erreichen.
 
-Für die Formulierung der Lernziele verwendet der Lernende das Format Objectives & Key Results (OKR).
+Für die Formulierung der Lernziele verwendet der Lernende das Format Objectives & Key Results (OKR). Pro Sprint werden maximal fünf Lernziele gesteckt.
 
-Der Lernende kann die Lernziele alleine, im Lerndandem (2 Personen) oder im Circle (4-5 Personen) verfolgen.
+Die Erreichung eines Lernziels wird als Lernprojekt formuliert. Das Lernprojekt besteht mindestens aus dem dokumentierten Ziel (OKR) und einer Checkliste mit für die Zielerreichung notwendigen Aufgaben.
+
+Der Lernende kann die Lernziele alleine, im Lerntandem (2 Personen) oder im Circle (4-5 Personen) verfolgen.
 
 # lernOS Toolbox
 Die lernOS Toolbox stellt Leitfäden zu Tools und Methoden bereit, die Individuen, Teams oder Organisationen im Rahmen ihres lernOS Ansatzes verwenden können.
