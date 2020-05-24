@@ -23,7 +23,9 @@ Für die Formulierung der Lernziele verwendet der Lernende das Format Objectives
 
 Die Erreichung eines Lernziels wird als Lernprojekt formuliert. Das Lernprojekt besteht mindestens aus dem dokumentierten Ziel (OKR) und einer Checkliste mit für die Zielerreichung notwendigen Aufgaben.
 
-Der Lernende kann die Lernziele alleine, im Lerntandem (2 Personen) oder im Circle (4-5 Personen) verfolgen.
+Der Lernende entscheidet pro Lernziel, ob er sie alleine, im Lerntandem (2 Personen) oder im Circle (4-5 Personen) verfolgt.
+
+Der Lernende führt ein wöchentliches, 1-stündigen Termin "Weekly" (auch lernOS Weekly) durch, um den Lernfortschritt zu kontrollieren und neue Aufgaben zu planen. Beim Lernen im Tandem oder im Circle sind weitere Weekly's notwendig (i.d.R. auch 1-stündig).
 
 # lernOS Toolbox
 Die lernOS Toolbox stellt Leitfäden zu Tools und Methoden bereit, die Individuen, Teams oder Organisationen im Rahmen ihres lernOS Ansatzes verwenden können.
