@@ -32,11 +32,11 @@
 
 ## lernOS Core Canvas Elemente
 * Zweck & Purpose (Means)
-* Ziele & Schlüsselergebnisse (Ends)
+* Ziele & Schlüsselergebnisse (Ends, Strategie)
 * Rollen & Aufgaben (inkl. Projekte)
-* Technik & Infrastruktur (Ablageorte)
-* Wissensgebiete & Themen (Fertigkeiten, Fähigkeiten)
+* Technik & Infrastruktur (Ablageorte, Werkzeug)
+* Wissensgebiete & Themen (Fertigkeiten/Skills/erlernbar, Fähigkeiten/Disposition/Talent)
 * Netzwerke & Communities
-* Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln)
+* Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln, Methode/Beschreibung einer Fertigkeit)
 * Zielgruppen (Kunden aufführen oder nicht? Nur bei Organisationen? Schnittstellen?)
 * Kultur & Werte (auf individueller Ebene Einstellung & Werte, Einstellung/Haltung, Normen, Prinzipien)
