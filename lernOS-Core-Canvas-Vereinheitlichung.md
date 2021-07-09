@@ -9,30 +9,34 @@
 * OK Zweck & Purpose
 * OK Meine Rollen
 * OK Meine Aufgaben
-* Meine Projekt
+* OK Meine Projekt
 * OK Meine Ziele & Schlüsselergebnisse
 * OK Meine Lern- und Arbeitsumgebung (Workplace)
-* Meine Beziehungen
-* Meine Sozialen Netzwerke
+* OK Meine Beziehungen
+* OK Meine Sozialen Netzwerke
 * OK Mein Wissen & Meine Fähigkeiten
 * OK Meine WissensWerte
 
 ## Elemente lernOS für Organisationen Canvas (Version 0.7)
 * OK Zweck & Purpose
-* Hierarchie & Prozesse
+* OK Hierarchie & Prozesse
 * OK Technik & Infrastruktur
-* Netzwerk & Communities
+* OK Netzwerk & Communities
 * OK Mensch & Fähigkeiten
 * OK Vision, Strategie & Ziele
-* Kultur & Werte
-* Kunden & Zielgruppen
-* Produkte & OK Ergebnisse
-* Stärken & Kapital
-* Schwächen & Risiken
+* OK Kultur & Werte
+* OK Kunden & Zielgruppen
+* OK Produkte & OK Ergebnisse
+* OK Stärken & Kapital
+* OK Schwächen & Risiken
 
 ## lernOS Core Canvas Elemente
 * Zweck & Purpose (Means)
 * Ziele & Schlüsselergebnisse (Ends)
-* Rollen & Aufgaben
+* Rollen & Aufgaben (inkl. Projekte)
 * Technik & Infrastruktur (Ablageorte)
 * Wissensgebiete & Themen (Fertigkeiten, Fähigkeiten)
+* Netzwerke & Communities
+* Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln)
+* Zielgruppen (Kunden aufführen oder nicht? Nur bei Organisationen? Schnittstellen?)
+* Kultur & Werte (auf individueller Ebene Einstellung & Werte, Einstellung/Haltung, Normen, Prinzipien)
