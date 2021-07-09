@@ -2,6 +2,9 @@
 * [lernOS für Dich Canvas](https://github.com/cogneon/lernos-for-you/blob/master/de/src/images/lernOS-Canvas-for-you-Canvas-de.svg)
 * [lernOS für Organisationen Canvas](https://github.com/cogneon/lernos-for-organizations/blob/master/de/src/images/lernOS-Canvas-for-Organizations-de.svg)
 
+## Übersicht grafisch
+![Stack of Canvasses](https://github.com/karstenpe/lernos-core/blob/master/lernOS%20Canvas/de/Canvas-Carnival_kpe.pptx.png?raw=true)
+
 ## Elemente lernOS für Dich Canvas
 * Zweck & Purpose
 * Meine Rollen
