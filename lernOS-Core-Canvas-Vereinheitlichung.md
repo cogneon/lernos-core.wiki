@@ -6,26 +6,33 @@
 ![Stack of Canvasses](https://github.com/karstenpe/lernos-core/blob/master/lernOS%20Canvas/de/Canvas-Carnival_kpe.pptx.png?raw=true)
 
 ## Elemente lernOS für Dich Canvas (Version 2.0)
-* Zweck & Purpose
-* Meine Rollen
-* Meine Aufgaben
+* OK Zweck & Purpose
+* OK Meine Rollen
+* OK Meine Aufgaben
 * Meine Projekt
-* Meine Ziele & Schlüsselergebnisse
-* Meine Lern- und Arbeitsumgebung
+* OK Meine Ziele & Schlüsselergebnisse
+* OK Meine Lern- und Arbeitsumgebung (Workplace)
 * Meine Beziehungen
 * Meine Sozialen Netzwerke
-* Mein Wissen & Meine Fähigkeiten
-* Meine WissensWerte
+* OK Mein Wissen & Meine Fähigkeiten
+* OK Meine WissensWerte
 
 ## Elemente lernOS für Organisationen Canvas (Version 0.7)
-* Zweck & Purpose
+* OK Zweck & Purpose
 * Hierarchie & Prozesse
-* Technik & Infrastruktur
+* OK Technik & Infrastruktur
 * Netzwerk & Communities
-* Mensch & Fähigkeiten
-* Vision, Strategie & Ziele
+* OK Mensch & Fähigkeiten
+* OK Vision, Strategie & Ziele
 * Kultur & Werte
 * Kunden & Zielgruppen
-* Produkte & Ergebnisse
+* Produkte & OK Ergebnisse
 * Stärken & Kapital
 * Schwächen & Risiken
+
+## lernOS Core Canvas Elemente
+* Zweck & Purpose (Means)
+* Ziele & Schlüsselergebnisse (Ends)
+* Rollen & Aufgaben
+* Technik & Infrastruktur (Ablageorte)
+* Wissensgebiete & Themen (Fertigkeiten, Fähigkeiten)
