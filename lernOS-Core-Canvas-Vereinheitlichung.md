@@ -5,7 +5,7 @@
 ## Übersicht grafisch
 ![Stack of Canvasses](https://github.com/karstenpe/lernos-core/blob/master/lernOS%20Canvas/de/Canvas-Carnival_kpe.pptx.png?raw=true)
 
-## Elemente lernOS für Dich Canvas
+## Elemente lernOS für Dich Canvas (Version 2.0)
 * Zweck & Purpose
 * Meine Rollen
 * Meine Aufgaben
@@ -17,7 +17,7 @@
 * Mein Wissen & Meine Fähigkeiten
 * Meine WissensWerte
 
-## Elemente lernOS für Dich Canvas
+## Elemente lernOS für Organisationen Canvas (Version 0.7)
 * Zweck & Purpose
 * Hierarchie & Prozesse
 * Technik & Infrastruktur
