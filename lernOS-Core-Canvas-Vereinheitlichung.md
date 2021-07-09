@@ -8,10 +8,11 @@
 * Meine Aufgaben
 * Meine Projekt
 * Meine Ziele & Schlüsselergebnisse
-* ...
+* Meine Lern- und Arbeitsumgebung
 * Meine Beziehungen
 * Meine Sozialen Netzwerke
 * Mein Wissen & Meine Fähigkeiten
 * Meine WissensWerte
 
 ## Elemente lernOS für Dich Canvas
+* Hierarchie & Prozesse
