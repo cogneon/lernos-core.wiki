@@ -15,4 +15,14 @@
 * Meine WissensWerte
 
 ## Elemente lernOS für Dich Canvas
+* Zweck & Purpose
 * Hierarchie & Prozesse
+* Technik & Infrastruktur
+* Netzwerk & Communities
+* Mensch & Fähigkeiten
+* Vision, Strategie & Ziele
+* Kultur & Werte
+* Kunden & Zielgruppen
+* Produkte & Ergebnisse
+* Stärken & Kapital
+* Schwächen & Risiken
