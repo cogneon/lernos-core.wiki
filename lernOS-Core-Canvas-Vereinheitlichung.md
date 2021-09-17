@@ -40,3 +40,13 @@
 * Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln, Methode/Beschreibung einer Fertigkeit)
 * Zielgruppen (Kunden aufführen oder nicht? Nur bei Organisationen? Schnittstellen?)
 * Kultur & Werte (auf individueller Ebene Einstellung & Werte, Einstellung/Haltung, Normen, Prinzipien)
+
+## Ergebnis
+* lernOS für Organisationen Canvas: https://media.cogneon.de/index.php/s/Ap5SdoxiLZ63T82
+* lernOS für Teams Canvas: https://media.cogneon.de/index.php/s/saA28X6PwHgLqP9
+* lernOS für Dich: https://media.cogneon.de/index.php/s/4BMJdeb52bewKPw
+
+## Nächste Schritte
+* Veränderungsvorschlag Simon: "Führung" bei Organisationen/Teams noch mit aufnehmen (z.B. "Führung & Kultur" oder "Führung, Kultur & Werte")
+* Canvas in die Leitfäden einbauen
+* Leitfragen für alle Dimensionen erstellen (Quelle: KM Chef Canvas, ISO 30401)
