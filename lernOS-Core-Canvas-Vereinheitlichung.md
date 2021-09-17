@@ -47,6 +47,6 @@
 * lernOS für Dich: https://media.cogneon.de/index.php/s/4BMJdeb52bewKPw
 
 ## Nächste Schritte
-* Veränderungsvorschlag Simon: "Führung" bei Organisationen/Teams noch mit aufnehmen (z.B. "Führung & Kultur" oder "Führung, Kultur & Werte")
+* Veränderungsvorschlag Simon: "Führung" bei Organisationen/Teams noch mit aufnehmen (z.B. "Führung & Kultur" oder "Führung, Kultur & Werte") -> nein, in Fragen formulieren
 * Canvas in die Leitfäden einbauen
 * Leitfragen für alle Dimensionen erstellen (Quelle: KM Chef Canvas, ISO 30401)
