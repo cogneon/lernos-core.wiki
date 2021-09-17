@@ -50,3 +50,6 @@
 * Veränderungsvorschlag Simon: "Führung" bei Organisationen/Teams noch mit aufnehmen (z.B. "Führung & Kultur" oder "Führung, Kultur & Werte") -> nein, in Fragen formulieren
 * Canvas in die Leitfäden einbauen
 * Leitfragen für alle Dimensionen erstellen (Quelle: KM Chef Canvas, ISO 30401)
+   * Wir machen ein Pad https://meet.cogneon.de/pad/p/lernos-core
+   * Ins Pad die 47 ISO 30401 Anforderungen kopieren + die Dimensionen des Canvas (für Org.)
+   * Anforderungen als Fragen im Canvas bei den Dimensionen formulieren (3-5 Fragen/Dimension)
