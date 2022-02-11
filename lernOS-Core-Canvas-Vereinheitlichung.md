@@ -34,10 +34,14 @@
 * Zweck & Purpose (Means)
 * Ziele & Schlüsselergebnisse (Ends, Strategie)
 * Rollen & Aufgaben (inkl. Projekte)
+* * Individuum: Fertigkeiten und Kompetenzen
 * Technik & Infrastruktur (Ablageorte, Werkzeug)
 * Wissensgebiete & Themen (Fertigkeiten/Skills/erlernbar, Fähigkeiten/Disposition/Talent)
+** Individuum: Interessen & Wissensgebiete
 * Netzwerke & Communities
 * Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln, Methode/Beschreibung einer Fertigkeit)
+* * TeamEbene: Schnittstellen und Routinen / Rituale / <Scrum-Jargon>
+* * Individuum: Bezugsgruppen und Rollen
 * Zielgruppen (Kunden aufführen oder nicht? Nur bei Organisationen? Schnittstellen?)
 * Kultur & Werte (auf individueller Ebene Einstellung & Werte, Einstellung/Haltung, Normen, Prinzipien)
 
