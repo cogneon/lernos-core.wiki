@@ -41,7 +41,7 @@
 * Netzwerke & Communities
 * Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln, Methode/Beschreibung einer Fertigkeit)
 * * TeamEbene: Schnittstellen und Routinen / Rituale / <Scrum-Jargon>
-* * Individuum: Bezugsgruppen und Rollen
+* * Individuum: Bezugsgruppen (Peers) und Rollen
 * Zielgruppen (Kunden aufführen oder nicht? Nur bei Organisationen? Schnittstellen?)
 * Kultur & Werte (auf individueller Ebene Einstellung & Werte, Einstellung/Haltung, Normen, Prinzipien)
 
