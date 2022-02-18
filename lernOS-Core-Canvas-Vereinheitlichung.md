@@ -36,7 +36,7 @@
 * Rollen & Aufgaben (inkl. Projekte)
 * * Individuum: Fertigkeiten und Kompetenzen
 * Technik & Infrastruktur (Ablageorte, Werkzeug)
-* Wissensgebiete & Themen (Fertigkeiten/Skills/erlernbar, Fähigkeiten/Disposition/Talent)
+* Wissensgebiete & Themen (Org-Ebene: core-competencies; Fertigkeiten/Skills/erlernbar, Fähigkeiten/Disposition/Talent)
 ** Individuum: Interessen & Wissensgebiete
 * Netzwerke & Communities
 * Hierarchien/Strukturen & Prozesse/Rollen (formelle Regeln, Methode/Beschreibung einer Fertigkeit)
