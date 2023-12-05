@@ -1,6 +1,6 @@
 Dieses Kernteam-Treffen ist das erste seiner Art und dient dem Auftakt (s.a. [Blog](https://cogneon.github.io/lernos/de/blog/2023/11/25/konstituierung-eines-lernos-kernteams/)). Wir nutzen den Termin zum Kennenlernen und Sammeln von Themen für 2024.
 
-# Agenda
+# Themen
 - Check-in
 - Why another meeting? (Simon)
 - Vorstellungsrunde: Name, Thema (z.B. Leitfaden), was treibt mich/uns aktuell um? (alle, Simon schreibt Themen mit)
