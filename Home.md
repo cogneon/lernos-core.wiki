@@ -3,7 +3,7 @@ Welcome to the lernOS wiki! Everybody can contribute content related to #lernOS.
 # Kernteam-Treffen
 Das lernOS Kernteam besteht aus den Core Entwickler:innen, dem Kommunikationsteam, je 1 Vertreter:in je Leitfaden-Team, (optional) den Beiräten und weiteren besonders aktiven Community Mitgliedern. Das Kernteam-Treffen ist idR am 3. Freitag im Monat von 15-16 Uhr.
 
-- lernOS Kernteam-Teffen am 15.12.2023
+- [lernOS Kernteam-Teffen am 15.12.2023](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.12.2023)
 
 # Tutorials
 * [How to use MS Teams and OneNote in Circles](https://github.com/simondueckert/lernos-core/wiki/How-to-use-MS-Teams-and-OneNote-in-Circles)
