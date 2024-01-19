@@ -8,7 +8,7 @@ Das lernOS Kernteam besteht aus den Core Entwickler:innen, dem Kommunikationstea
 
 # Arbeitsthemen
 - Hackathon zur Umstellung der Leitfäden
-- Website lernos.org
+- [Website lernos.org](https://github.com/cogneon/lernos-core/wiki/Website-lernos.org)
 
 # Tutorials
 * [How to use MS Teams and OneNote in Circles](https://github.com/simondueckert/lernos-core/wiki/How-to-use-MS-Teams-and-OneNote-in-Circles)
