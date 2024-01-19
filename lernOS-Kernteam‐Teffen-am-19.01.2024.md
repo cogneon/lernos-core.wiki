@@ -1,2 +1,6 @@
 # Themen
-- ...
+- Lightning Talk 37C3 ([Aufzeichnung](https://media.ccc.de/v/37c3-lightningtalks-58012-single-source-publishing-mit-markdown-github-mkdocs-material-und-pandoc)) - Hinweis auf Umgang mit Binärdateien im Repository, das hat Leitfade Prozessmodellierung schon richtig gemacht (https://github.com/cogneon/lernos-prozessmodellierung) TLDR: die müssen da raus :)
+- Discord Kanal #lernos-core für "den Chat zwischendurch" ([Einladungslink](https://discord.gg/u8R55MnGgk))
+- Reihenfolge und Vorgehen der Anpassungen der Leitfäden ([CONNECT-Beitrag](https://community.cogneon.de/t/lernos-leitfaden-status/3908/5)) (Veröffentlichung, Inhaltsverzeichnis, Produktionskette v2, Zweisprachigkeit) -> Idee: Hackathon-Block 120 Minuten (Freitags, Januar/Februar von 13-15 Uhr)
+- Aufbau der Leitfaden "Landing Pages" auf lernos.org - welche Inhaltsblöcke müssen da drauf? ([Beispiel erster Prototyp lernOS für Dich](https://cogneon.github.io/lernos/de/lernos-for-you/)) - Sammlung auf https://pad.cogneon.io/p/lernos-landing-page
+- Kommentar von Bernd beim letzten Treffen: wie können wir den Einstieg in lernOS in Unternehmen vereinfachen (Überblick, welche Leitfäden gibt es, welche sind "Enterprise-ready")
