@@ -1,4 +1,5 @@
 # Themen
+- Website [cogneon.de/loscon24](https://cogneon.de/loscon24) und Ticketing sind online (Wichtig für Leitfaden-Teams: 3 Freitickets je Team werden heute noch verschickt, bitte BIS ENDE FEBRUAR einlösen)
 - Lightning Talk 37C3 ([Aufzeichnung](https://media.ccc.de/v/37c3-lightningtalks-58012-single-source-publishing-mit-markdown-github-mkdocs-material-und-pandoc)) - Hinweis auf Umgang mit Binärdateien im Repository, das hat Leitfade Prozessmodellierung schon richtig gemacht (https://github.com/cogneon/lernos-prozessmodellierung) TLDR: die müssen da raus :)
 - Discord Kanal #lernos-core für "den Chat zwischendurch" ([Einladungslink](https://discord.gg/u8R55MnGgk))
 - Reihenfolge und Vorgehen der Anpassungen der Leitfäden ([CONNECT-Beitrag](https://community.cogneon.de/t/lernos-leitfaden-status/3908/5)) (Veröffentlichung, Inhaltsverzeichnis, Produktionskette v2, Zweisprachigkeit) -> Idee: Hackathon-Block 120 Minuten (Freitags, Januar/Februar von 13-15 Uhr)
