@@ -6,6 +6,10 @@ Das lernOS Kernteam besteht aus den Core Entwickler:innen, dem Kommunikationstea
 - [lernOS Kernteam-Teffen am 15.12.2023](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.12.2023)
 - [lernOS Kernteam-Teffen am 19.01.2024](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-19.01.2024)
 
+# Arbeitsthemen
+- Hackathon zur Umstellung der Leitfäden
+- Website lernos.org
+
 # Tutorials
 * [How to use MS Teams and OneNote in Circles](https://github.com/simondueckert/lernos-core/wiki/How-to-use-MS-Teams-and-OneNote-in-Circles)
 * [How to fork a lernOS Guide](https://github.com/cogneon/lernos-core/wiki/How-to-fork-a-lernOS-Guide)
