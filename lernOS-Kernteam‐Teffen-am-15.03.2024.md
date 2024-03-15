@@ -7,3 +7,4 @@
    - Andreas hat einen Weg gefunden, Binärdateien im Repository in "Realeases" zu speichern, nicht im Code
    - Landing Pages der Leitfäden anlegen (Sammlung auf https://pad.cogneon.io/p/lernos-landing-page)
    - Checkliste Qualitätssicherung von Jan ([CONNECT-Beitrag](https://community.cogneon.de/t/lernos-lernreisen-und-autoritaet/3929))
+   - Onenote und Obsidian Vault als Zielformate Produktionskette
