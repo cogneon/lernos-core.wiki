@@ -1,6 +1,6 @@
 # Themen
 - Simon: Sorry für den Februar-Termin, hatte das Skifahren nicht im Kalender
-- Follow-up zum [Hackathon](https://github.com/cogneon/lernos-core/wiki/4.-lernOS-Hackathon-%22Leitfaden-Support%22)
+- Follow-up zum [Hackathon](https://github.com/cogneon/lernos-core/wiki/4.-lernOS-Hackathon-%22Leitfaden-Support%22) -> Nochmal 1-2 Termine aufsetzten, Thomas fragt
 - [lernOS KI MOOC](https://loscon.lernos.org/de/kimooc24/) (6.5.-21.6.), [Anmeldung auf meetup.com](https://www.meetup.com/cogneon/events/297769514/)
 - loscon24 CfP ab 18.3. - Call an Leitfaden-Teams geht raus, mit Aufruf zu Sessions "Wo spielt KI in Euren Leitfäden eine Rolle?"
 - Offene Themen (damit sie nicht untergehen)
