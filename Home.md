@@ -6,7 +6,8 @@ Das lernOS Kernteam besteht aus den Core Entwickler:innen, dem Kommunikationstea
 - [lernOS Kernteam-Teffen am 15.12.2023](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.12.2023)
 - [lernOS Kernteam-Teffen am 19.01.2024](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-19.01.2024)
 - [4. lernOS Hackathon "Leitfaden Support"](https://github.com/cogneon/lernos-core/wiki/4.-lernOS-Hackathon-%22Leitfaden-Support%22)
-- [lernOS Kernteam-Teffen am 19.01.2024](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.03.2024)
+- [lernOS Kernteam-Teffen am 15.03.2024](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.03.2024)
+- [lernOS Kernteam-Teffen am 15.03.2024](https://github.com/cogneon/lernos-core/wiki/lernOS-Kernteam%E2%80%90Teffen-am-15.03.2024)
 
 # Arbeitsthemen
 - Hackathon zur Umstellung der Leitfäden
