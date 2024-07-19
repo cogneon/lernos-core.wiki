@@ -5,7 +5,7 @@
    - CTA: Die Verbreitung von lernOS in Organisationen deutlich verbessern (Website, Material und Formate zur Einführung, Leitfaden-Anpassung, Supporter etc.)
    - CTA: lernOS internationalisieren (Website & Leitfäden mindestens de + en, Etablierung Community in anderen Ländern, loscon25 wieder mehrsprachig)
 - Leitfaden Landing Pages (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
-   - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you/)
+   - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you)
    - [lernOS für Organisationen](https://cogneon.github.io/lernos-for-organizations/de/)
    - [lernOS Achtsamkeit](https://cogneon.github.io/lernos-achtsamkeit/de/)
    - [lernOS BarCamp](https://cogneon.github.io/lernos-barcamp/de/)
