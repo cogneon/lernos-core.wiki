@@ -36,5 +36,6 @@ Hier sammeln wir alles, was wg. kimooc24 und loscon24 liegen geblieben ist:
 # Nächste Aktivitäten
 - Nächstes Kernteam-Treffen: 16.08.2024
 - Assembly beim [KnowledgeCamp](https://www.gfwm.de/gkc24/) am 10.-11.10. in Berlin? Schreibt euch hier mal rein, wenn ihr hingeht, damit wir sehen, ob sich lohnt etwas zu organisieren: Simon, ...
+- Oli macht Community Bereich auf ZP (10.09., 12-14 Uhr)
 - [COPETRI](https://www.copetri.com/) Popup 2025?
 - re:publica Popup 2025?
