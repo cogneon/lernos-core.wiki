@@ -1,9 +1,17 @@
 # Themen
 - **loscon24 Nachlese**
-   - Wie hat es euch gefallen? Was sind die "key takeaways"? Wünsche für nächstes Jahr? (Pivi: Slot für "was neues" z.B. Fuckup-Night, Thomas: Hands-on wie in Walldorf Promptathon, länger als Session z.B. 2-3 Stunden ggf. Extra-Raum, Marcel: CLC Promtathon Leitfaden, Tabelle mit Promptathon vs. Prompt Battle)
-   - Neuer Ansatz: lernOS als "Lifestyle des Lebenslangen Lernens" ([Folien von Simon](https://simondueckert.github.io/presentations/loscon24/#/14/0/1))
+   - Wie hat es euch gefallen? Was sind die "key takeaways"? Wünsche für nächstes Jahr? (Pivi: Slot für "was neues" z.B. Fuckup-Night, Thomas: Hands-on wie in Walldorf Promptathon, länger als Session z.B. 2-3 Stunden ggf. Extra-Raum, Marcel: CLC Promtathon Leitfaden, Tabelle mit Promptathon vs. Prompt Battle, Marcel: Kopplung mit nuedigital noch verbessern, Themen von uns dort, Leute von dort bei uns -> auswerten)
+   - Neuer Ansatz: lernOS als "Lifestyle des Lebenslangen Lernens" ([Folien von Simon](https://simondueckert.github.io/presentations/loscon24/#/14/0/1)) (Diskussion: evtl. anderen Begriff wie Mindset, Haltung verwenden, oder nur "learning lifestyle", am Ende wurde Lifestyle mehrheitlich als geeignet weil "ganzheitlich" angesehen)
    - CTA: Die Verbreitung von lernOS in Organisationen deutlich verbessern (Website, Material und Formate zur Einführung, Leitfaden-Anpassung, Supporter etc.) - Schaffen wir es in das [NWB](https://www.linkedin.com/feed/update/urn:li:activity:7219272100065251330?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7219272100065251330%29)?
    - CTA: lernOS internationalisieren (Website & Leitfäden mindestens de + en, Etablierung Community in anderen Ländern, loscon25 wieder mehrsprachig)
+- Ideen für mehr Sichtbarkeit von lernOS
+   - Monatliches Meetup neben der loscon etablieren (eines für alle Themen, nicht eines je Leitfaden)
+   - Meetup nutzen, um danach LCEs zu starten (selbstorganisiert durch Leitfaden Teams)
+   - Einführung für "Newbies" anbieten (Idee Simon: wie bei Subscribe einfach vor Meetup, Idee Thomas: Onboarding Journey für Noobs durchdenken, wie Customer Journey)
+   - SEO für lernOS Content (Thomas)
+   - Infos für spezielle Zielgruppen, z.B. HRler anbieten
+   - Thomas: LCE durch Firmen sponsoren lassen?
+   - Linkedin Live von lernOS Seite anbieten (Audio vs. Video, Sabrina: bei Video wenig Interaktion)
 - **Leitfaden Landing Pages** (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
    - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you) (Simon)
    - [lernOS für Organisationen](https://pad.cogneon.io/p/lp-lernos-for-organizations) (Simon)
