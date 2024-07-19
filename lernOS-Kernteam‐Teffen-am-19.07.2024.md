@@ -1,2 +1,27 @@
 # Themen
-- ...
+- loscon24 Nachlese
+   - Wie hat es euch gefallen? Was sind die "key takeaways"? Wünsche für nächstes Jahr?
+   - Neuer Ansatz: lernOS als "Lifestyle des Lebenslangen Lernens" ([Folien von Simon](https://simondueckert.github.io/presentations/loscon24/#/14/0/1))
+   - CTA: Die Verbreitung von lernOS in Organisationen deutlich verbessern (Website, Material und Formate zur Einführung, Leitfaden-Anpassung, Supporter etc.)
+   - CTA: lernOS internationalisieren (Website & Leitfäden mindestens de + en, Etablierung Community in anderen Ländern, loscon25 wieder mehrsprachig)
+- Leitfaden Landing Pages (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
+   - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you/)
+   - [lernOS für Organisationen](https://cogneon.github.io/lernos-for-organizations/de/)
+   - [lernOS Achtsamkeit](https://cogneon.github.io/lernos-achtsamkeit/de/)
+   - [lernOS BarCamp](https://cogneon.github.io/lernos-barcamp/de/)
+   - [lernOS Community Management](https://cogneon.github.io/lernos-cmgmt/de/)
+   - [lernOS Content Curation](https://cogneon.github.io/lernos-content-curation/de/)
+   - [lernOS Digitale Zusammenarbeit](https://cogneon.github.io/lernos-digitale-zusammenarbeit/de/)
+   - [lernOS Digitales Ökosystem](https://cogneon.github.io/lernos-digitales-oekosystem/de/)
+   - [lernOS Diversity & Inclusion](https://cogneon.github.io/lernos-diversity/de/)
+   - [lernOS ePortfolio](https://cogneon.github.io/lernos-eportfolio/de/)
+   - [lernOS Expert Debriefing](https://cogneon.github.io/lernos-expert-debriefing/de/)
+   - [lernOS Künstliche Intelligenz](https://ai.lernos.org/)
+   - [lernOS Podcasting](https://cogneon.github.io/lernos-podcasting/de/)
+   - [lernOS Problem Solving](https://cogneon.github.io/lernos-problem-solving/de/)
+   - [lernOS Prozessmodellierung](https://cogneon.github.io/lernos-prozessmodellierung/de/)
+   - [lernOS Sketchnoting](https://cogneon.github.io/lernos-sketchnoting/de/)
+   - [lernOS Zettelkasten](https://cogneon.github.io/lernos-zettelkasten/de/)
+# Nächste Aktivitäten
+- Nächstes Kernteam-Treffen: 16.08.2024
+- Assembly beim KnowledgeCamp am 10.-11.10. in Berlin?
