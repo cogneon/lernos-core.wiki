@@ -21,6 +21,7 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung)
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten)
+   - Bitte bis zum nächsten Kernteam-Treffen ausfüllen
 # Sammlung offener Punkte (alles was wg. kimooc24 und loscon24 liegen geblieben ist)
    - HLS/Umgang mit Wochen vs. Katas im Leitfaden Digitale Zusammenarbeit (Magnus)
 # Nächste Aktivitäten
