@@ -1,6 +1,6 @@
 # Themen
 - **loscon24 Nachlese**
-   - Wie hat es euch gefallen? Was sind die "key takeaways"? Wünsche für nächstes Jahr? (Pivi: Slot für "was neues" z.B. Fuckup-Night, Thomas: Hands-on wie in Walldorf Promptathon, länger als Session z.B. 2-3 Stunden ggf. Extra-Raum)
+   - Wie hat es euch gefallen? Was sind die "key takeaways"? Wünsche für nächstes Jahr? (Pivi: Slot für "was neues" z.B. Fuckup-Night, Thomas: Hands-on wie in Walldorf Promptathon, länger als Session z.B. 2-3 Stunden ggf. Extra-Raum, Marcel: CLC Promtathon Leitfaden, Tabelle mit Promptathon vs. Prompt Battle)
    - Neuer Ansatz: lernOS als "Lifestyle des Lebenslangen Lernens" ([Folien von Simon](https://simondueckert.github.io/presentations/loscon24/#/14/0/1))
    - CTA: Die Verbreitung von lernOS in Organisationen deutlich verbessern (Website, Material und Formate zur Einführung, Leitfaden-Anpassung, Supporter etc.) - Schaffen wir es in das [NWB](https://www.linkedin.com/feed/update/urn:li:activity:7219272100065251330?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7219272100065251330%29)?
    - CTA: lernOS internationalisieren (Website & Leitfäden mindestens de + en, Etablierung Community in anderen Ländern, loscon25 wieder mehrsprachig)
