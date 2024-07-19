@@ -22,12 +22,15 @@
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
    - Bitte: bis zum nächsten Kernteam-Treffen ausfüllen
+- Termin und Thema loscon25
 
 # Sammlung offener Punkte 
 
 Hier sammeln wir alles, was wg. kimooc24 und loscon24 liegen geblieben ist:
 
-   - HLS/Umgang mit Wochen vs. Katas im Leitfaden Digitale Zusammenarbeit (Magnus)
+- HLS/Umgang mit Wochen vs. Katas im Leitfaden Digitale Zusammenarbeit (Magnus)
+- Umstellung Produktionskette so, dass Binärdateien (PDF & Co) nicht mehr im Repo landen (Andreas hat da die Vorarbeit genacht). Das führt dazu, dass wir mit der Verwendung von Branches noch eine Komplexitätsstufe in die Repos bekommen.
+- Support für Thomas zur Umsetzung Change Mangement Leitfaden
 
 # Nächste Aktivitäten
 - Nächstes Kernteam-Treffen: 16.08.2024
