@@ -23,7 +23,7 @@
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
    - Bitte: bis zum nächsten Kernteam-Treffen ausfüllen
-- Termin und Thema loscon25
+- Termin und Thema loscon25: 1.-2.7.
 
 # Sammlung offener Punkte 
 
