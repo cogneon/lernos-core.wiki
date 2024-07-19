@@ -21,10 +21,16 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
-   - Bitte bis zum nächsten Kernteam-Treffen ausfüllen
-# Sammlung offener Punkte (alles was wg. kimooc24 und loscon24 liegen geblieben ist)
+   - Bitte: bis zum nächsten Kernteam-Treffen ausfüllen
+
+# Sammlung offener Punkte 
+
+Hier sammeln wir alles, was wg. kimooc24 und loscon24 liegen geblieben ist:
+
    - HLS/Umgang mit Wochen vs. Katas im Leitfaden Digitale Zusammenarbeit (Magnus)
+
 # Nächste Aktivitäten
 - Nächstes Kernteam-Treffen: 16.08.2024
-- Assembly beim KnowledgeCamp am 10.-11.10. in Berlin?
-- COPETRI Popup 2024?
+- Assembly beim [KnowledgeCamp](https://www.gfwm.de/gkc24/) am 10.-11.10. in Berlin? Schreibt euch hier mal rein, wenn ihr hingeht, damit wir sehen, ob sich lohnt etwas zu organisieren: Simon, ...
+- [COPETRI](https://www.copetri.com/) Popup 2025?
+- re:publica Popup 2025?
