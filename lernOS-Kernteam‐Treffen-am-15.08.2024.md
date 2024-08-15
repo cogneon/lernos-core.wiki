@@ -16,4 +16,4 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
-- Neues Thema für lernOS Core - nach Canvas-Vereinheitlichung, strategisches Wissensmanagement (Karsten, Simon)
+- **Neues Thema für lernOS Core:** nach Canvas-Vereinheitlichung, strategisches Wissensmanagement (Karsten, Simon)
