@@ -1,4 +1,4 @@
-- **Leitfaden Landing Pages** (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
+- **Status Leitfaden Landing Pages** (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
    - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you) (Simon)
    - [lernOS für Organisationen](https://pad.cogneon.io/p/lp-lernos-for-organizations) (Simon)
    - [lernOS Achtsamkeit](https://pad.cogneon.io/p/lp-lernos-achtsamkeit) (Hardy)
@@ -16,3 +16,4 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
    - [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
+- Neues Thema für lernOS Core - nach Canvas-Vereinheitlichung, strategisches Wissensmanagement (Karsten, Simon)
