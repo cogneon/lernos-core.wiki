@@ -15,7 +15,7 @@
    - [lernOS Podcasting](https://pad.cogneon.io/p/lp-lernos-podcasting) (Simon)
    - OK [lernOS Problem Solving](https://pad.cogneon.io/p/lp-lernos-problem-solving) (Jan)
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
-   - OK [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
+   - OK [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl? Katrin)
    - OK [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
 - lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
 - Planung Launch Event für [Buch Learning Circles](https://amzn.to/4dAzHKc) - wer möchte mit-organisieren/was beisteuern (Simon)
