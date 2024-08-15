@@ -1,3 +1,4 @@
+- Kurzinfo: Learning Session Catalog, Sessions aus loscon sind auch dabei (Simon)
 - **Status Leitfaden Landing Pages** (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
    - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you) (Simon)
    - [lernOS für Organisationen](https://pad.cogneon.io/p/lp-lernos-for-organizations) (Simon)
@@ -16,4 +17,5 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
    - OK [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl?)
    - OK [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
+- lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
 - **Neues Thema für lernOS Core:** nach Canvas-Vereinheitlichung, strategisches Wissensmanagement (Karsten, Simon)
