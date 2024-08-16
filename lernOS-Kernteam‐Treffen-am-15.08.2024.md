@@ -19,4 +19,5 @@
    - OK [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
 - lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
 - Planung Launch Event für [Buch Learning Circles](https://amzn.to/4dAzHKc) - wer möchte mit-organisieren/was beisteuern (Simon)
+   - Mit Buch-Launch auch Meetup starten
 - **Neues Thema für lernOS Core:** nach Canvas-Vereinheitlichung, strategisches Wissensmanagement (Karsten, Simon)
