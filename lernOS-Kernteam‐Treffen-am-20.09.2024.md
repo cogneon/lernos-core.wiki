@@ -17,3 +17,5 @@
    - OK [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl? Katrin)
    - OK [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
 - lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
+   - Buch [Learning Circles](https://amzn.to/4esTQSx) (erscheint 3.11.) -> 12/24
+   - ...
