@@ -1,10 +1,10 @@
 - **Status Leitfaden Landing Pages** (Vorlage an KI Leitfaden ausprobiert, jetzt auf alle Leitfäden anwenden):
-   - [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you) (Simon)
+   - OK [lernOS für Dich](https://pad.cogneon.io/p/lp-lernos-for-you) (Simon)
    - [lernOS für Organisationen](https://pad.cogneon.io/p/lp-lernos-for-organizations) (Simon)
    - [lernOS Achtsamkeit](https://pad.cogneon.io/p/lp-lernos-achtsamkeit) (Hardy)
    - [lernOS BarCamp](https://pad.cogneon.io/p/lp-lernos-barcamp) (Simon)
-   - [lernOS Community Management](https://pad.cogneon.io/p/lp-lernos-cmgmt) (Achim)
-   - [lernOS Content Curation](https://pad.cogneon.io/p/lp-lernos-content-curation) (Stefan)
+   - OK [lernOS Community Management](https://pad.cogneon.io/p/lp-lernos-cmgmt) (Achim)
+   - OK [lernOS Content Curation](https://pad.cogneon.io/p/lp-lernos-content-curation) (Stefan)
    - OK [lernOS Digitale Zusammenarbeit](https://pad.cogneon.io/p/lp-lernos-digitale-zusammenarbeit) (Magnus)
    - [lernOS Digitales Ökosystem](https://pad.cogneon.io/p/lp-lernos-digitales-oekosystem) (Christian)
    - [lernOS Diversity & Inclusion](https://pad.cogneon.io/p/lp-lernos-diversity) (Pivi)
