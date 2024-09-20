@@ -10,7 +10,7 @@
    - [lernOS Diversity & Inclusion](https://pad.cogneon.io/p/lp-lernos-diversity) (Pivi)
    - [lernOS ePortfolio](https://pad.cogneon.io/p/lp-lernos-eportfolio) (Marcel)
    - [lernOS Expert Debriefing](https://pad.cogneon.io/p/lp-lernos-expert-debriefing) (Simon)
-   - [lernOS Leadership](https://pad.cogneon.io/p/lp-lernos-leadership) (Felix)
+   - OK [lernOS Leadership](https://pad.cogneon.io/p/lp-lernos-leadership) (Felix)
    - [lernOS Podcasting](https://pad.cogneon.io/p/lp-lernos-podcasting) (Simon)
    - OK [lernOS Problem Solving](https://pad.cogneon.io/p/lp-lernos-problem-solving) (Jan)
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
