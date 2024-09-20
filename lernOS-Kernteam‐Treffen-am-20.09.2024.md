@@ -16,7 +16,13 @@
    - [lernOS Prozessmodellierung](https://pad.cogneon.io/p/lp-lernos-prozessmodellierung) (Alex)
    - OK [lernOS Sketchnoting](https://pad.cogneon.io/p/lp-lernos-sketchnoting) (Karl? Katrin)
    - OK [lernOS Zettelkasten](https://pad.cogneon.io/p/lp-lernos-zettelkasten) (Andreas)
-- lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
+- **lernOS Meetup** (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
    - Buch [Learning Circles](https://amzn.to/4esTQSx) (erscheint 3.11.) -> 12/24
+   - KI Leitfaden Version 1.0 (vielleicht zusammen mit Lernreise, Promptathon, Prompt Battle als 2. Slot?)
+   - PKM Tool, Notizen + Zettelkasten (ggf. mit Beat/Biblionet, Rider/BulletJournal)
    - ...
 - Größer gedacht: Community Entwicklung in der lernOS Community
+   - Idee: lernOS CMGMT Leitfaden als Ausgangsbasis für Blogparade verwenden
+   - Dann den Lernpfad in einer wöchentlichen Blogparade verwenden, um Feedback zu sammeln
+   - Ergebnis als "Community Konzept" zusammenfassen (z.B. in Canvas auf Whiteboard dokumentieren)
+   - Emotionale Komponente berücksichtigen (Learning/Community-Moments that Matter), wesentliche Erfahrungsstränge, "Kit" der Community, "Wo habt ihr das a meisten gespürt" (wie können wir das verstärken)
