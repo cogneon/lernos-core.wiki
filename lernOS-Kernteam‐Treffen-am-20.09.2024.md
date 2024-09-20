@@ -5,7 +5,7 @@
    - [lernOS BarCamp](https://pad.cogneon.io/p/lp-lernos-barcamp) (Simon)
    - [lernOS Community Management](https://pad.cogneon.io/p/lp-lernos-cmgmt) (Achim)
    - [lernOS Content Curation](https://pad.cogneon.io/p/lp-lernos-content-curation) (Stefan)
-   - [lernOS Digitale Zusammenarbeit](https://pad.cogneon.io/p/lp-lernos-digitale-zusammenarbeit) (Magnus)
+   - OK [lernOS Digitale Zusammenarbeit](https://pad.cogneon.io/p/lp-lernos-digitale-zusammenarbeit) (Magnus)
    - [lernOS Digitales Ökosystem](https://pad.cogneon.io/p/lp-lernos-digitales-oekosystem) (Christian)
    - [lernOS Diversity & Inclusion](https://pad.cogneon.io/p/lp-lernos-diversity) (Pivi)
    - [lernOS ePortfolio](https://pad.cogneon.io/p/lp-lernos-eportfolio) (Marcel)
