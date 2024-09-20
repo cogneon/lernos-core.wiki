@@ -19,3 +19,4 @@
 - lernOS Meetup (1. Freitag im Monat, 13-14/max 15 Uhr, wann starten, wer hat Themen?)
    - Buch [Learning Circles](https://amzn.to/4esTQSx) (erscheint 3.11.) -> 12/24
    - ...
+- Größer gedacht: Community Entwicklung in der lernOS Community
